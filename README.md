@@ -9,6 +9,20 @@ Zhang, X., Albazroun, A., Wang, T., ... Gazzola, M. (2026). Soft snakes in compl
 - 3D models used in the paper.
 - Dataset with all the policies mentioned in the paper.
 
+## Prerequisites
+
+- **[POV-Ray](https://www.povray.org/)** — some scripts generate POV-Ray scene scripts and shells out to the `povray` binary to render them, so it must be installed separately and available on your `PATH`.
+  - Debian/Ubuntu: `sudo apt install povray`
+  - macOS: `brew install povray`
+  - Windows: download an installer from the [POV-Ray downloads page](http://www.povray.org/download/)
+
+  > Any POV-Ray 3.6+ install works.
+
+- **[FFmpeg](https://ffmpeg.org/)** — after rendering per-frame PNGs, `ffmpeg` is used to stitch them into a video, so it also needs to be on your `PATH`.
+  - Debian/Ubuntu: `sudo apt install ffmpeg`
+  - macOS: `brew install ffmpeg`
+  - Windows: download a build from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) or [ffmpeg.org/download.html](https://ffmpeg.org/download.html) and add the `bin` folder to your `PATH`
+
 ## To Setup environment
 
 ```
