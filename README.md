@@ -38,6 +38,6 @@ Due to the complexity of the mesh contact code, the contact results may vary sli
 
 [2] B. Scans, *Cracked asphalt with gravel low poly - free*, [Sketchfab](https://sketchfab.com/3d-models/cracked-asphalt-with-gravel-low-poly-free-13cd8e2f9e3245749980e46d58b6db8c), 2023. Licensed under the [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
 
-[3] J. Alander, *Gravel, mud and some dirt...*, [Sketchfab](https://sketchfab.com/3d-models/gravel-mud-and-some-dirt-88316d995c5ff40d4a317145f7668bef3), 2023. Licensed under the [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+[3] J. Alander, *Gravel, mud and some dirt...*, [Sketchfab](https://skfb.ly/oDAJ9), 2023. Licensed under the [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
 
 [4] D. V. Madrid, *Mars landscape*, [Sketchfab](https://sketchfab.com/3d-models/mars-landscape-83f6f32b0a694f939cd16bf04f5565ef), 2021. Licensed under the [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
