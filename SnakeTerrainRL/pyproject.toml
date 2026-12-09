@@ -1,0 +1,76 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mesh_pyelastica"
+version = "0.0.1"
+description = "Python software for simulating Cosserat rods with 3D mesh based objects."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Ali Albazroun", email = "aia@illinois.edu" },
+]
+
+keywords = [
+    "python",
+    "simulation",
+    "elastica",
+    "cosserat-rod",
+    "mesh",
+]
+
+
+[dependency-groups]
+dev = [
+    "black",
+    "pytest",
+    "coverage",
+    "pre-commit",
+    "pytest-html",
+    "pytest-cov",
+    "pytest-rng",
+    "pytest-mock",
+    "codecov",
+    "click",
+    "autoflake",
+    "mypy",
+    "mypy-extensions",
+    "flake8",
+]
+
+[tool.black]
+target-version = ["py38"]
+line-length = 88
+color = true
+
+exclude = '''
+/(
+    \.git
+    | \.hg
+    | \.mypy_cache
+    | \.tox
+    | \.venv
+    | _build
+    | buck-out
+    | build
+    | dist
+    | env
+    | venv
+)/
+'''
+
+[tool.pytest.ini_options]
+norecursedirs = [
+    "hooks",
+    "*.egg",
+    ".eggs",
+    "dist",
+    "build",
+    "docs",
+    ".tox",
+    ".git",
+    "__pycache__",
+]

@@ -1,0 +1,15 @@
+# Blender MTL File: 'None'
+# Material Count: 1
+
+newmtl debris_asfalto_1_5k.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 1
+map_Bump debris asfalto 1 5k_normal.jpg
+map_Kd debris asfalto 1 5k.jpg
+map_Ns debris asfalto 1 5k_roughness.jpg
